@@ -1,3 +1,5 @@
+
+
 # PC2-PU
 
 This repository contains a Pytorch implementation of the paper:
@@ -67,7 +69,7 @@ We checked our code and found a problem, which is fixed now. The results have al
    ```
    You will see the input and output results in the folder `log/PC2-PU`.
 
-8. The training and testing mesh files can be downloaded from [GoogleDrive](https://drive.google.com/open?id=1BNqjidBVWP0_MUdMTeGy1wZiR6fqyGmC).
+8. The training and testing mesh files can be downloaded from [GoogleDrive](https://drive.google.com/open?id=1BNqjidBVWP0_MUdMTeGy1wZiR6fqyGmC) and put in folder `data/mesh`.
 
 ### Evaluation code
 We provide the evaluation code. In order to use it, you need to install the CGAL library. Please refer [this link](https://www.cgal.org/download/linux.html) and  [PU-Net](https://github.com/yulequan/PU-Net) to install this library.
